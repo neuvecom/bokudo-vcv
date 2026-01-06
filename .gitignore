@@ -1,0 +1,16 @@
+# VCV Rack SDK (downloaded separately)
+Rack-SDK/
+*.zip
+
+# Build artifacts
+Bokudo/build/
+Bokudo/dist/
+Bokudo/plugin.dylib
+*.vcvplugin
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+*.code-workspace

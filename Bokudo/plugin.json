@@ -1,0 +1,23 @@
+{
+  "slug": "Bokudo",
+  "name": "Bokudo - 墨道",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Bokudo",
+  "author": "Yoshiharu Sato",
+  "authorEmail": "",
+  "authorUrl": "",
+  "pluginUrl": "",
+  "manualUrl": "",
+  "sourceUrl": "https://github.com/neuvecom/bokudo-vcv",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "BokudoCanvas",
+      "name": "Bokudo Canvas",
+      "description": "CV-controlled calligraphy canvas module",
+      "tags": ["Visual", "Controller"]
+    }
+  ]
+}

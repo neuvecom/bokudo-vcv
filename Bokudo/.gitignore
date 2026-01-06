@@ -1,0 +1,14 @@
+# Build output
+build/
+dist/
+plugin.dylib
+*.vcvplugin
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+*.code-workspace
+
+# SDK (downloaded separately)

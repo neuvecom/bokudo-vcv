@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="101.6mm" height="128.5mm" viewBox="0 0 101.6 128.5">
+  <!-- Background -->
+  <rect width="101.6" height="128.5" fill="#2d2a26"/>
+
+  <!-- Panel border -->
+  <rect x="0.5" y="0.5" width="100.6" height="127.5" fill="none" stroke="#4a4540" stroke-width="1"/>
+
+  <!-- Title -->
+  <text x="50.8" y="10" font-family="sans-serif" font-size="5" fill="#f5f3ef" text-anchor="middle" font-weight="bold">墨道</text>
+  <text x="50.8" y="14" font-family="sans-serif" font-size="2.5" fill="#a8a29e" text-anchor="middle">BOKUDO</text>
+
+  <!-- Canvas area background (will be drawn over by widget) -->
+  <rect x="5" y="15" width="90" height="90" fill="#faf9f7" stroke="#d6d3d1" stroke-width="0.5"/>
+
+  <!-- Input labels -->
+  <text x="12" y="108" font-family="sans-serif" font-size="2" fill="#f5f3ef" text-anchor="middle">X</text>
+  <text x="24" y="108" font-family="sans-serif" font-size="2" fill="#f5f3ef" text-anchor="middle">Y</text>
+  <text x="36" y="108" font-family="sans-serif" font-size="2" fill="#f5f3ef" text-anchor="middle">PRES</text>
+  <text x="48" y="108" font-family="sans-serif" font-size="2" fill="#f5f3ef" text-anchor="middle">GATE</text>
+
+  <!-- Knob labels -->
+  <text x="62" y="108" font-family="sans-serif" font-size="2" fill="#f5f3ef" text-anchor="middle">SIZE</text>
+  <text x="74" y="108" font-family="sans-serif" font-size="2" fill="#f5f3ef" text-anchor="middle">INK</text>
+  <text x="86" y="108" font-family="sans-serif" font-size="2" fill="#f5f3ef" text-anchor="middle">SMTH</text>
+
+  <!-- Decorative calligraphy stroke hint -->
+  <path d="M 15 20 Q 25 25, 35 22 Q 50 18, 70 30 Q 85 42, 90 55" fill="none" stroke="#e5e2dd" stroke-width="0.3" opacity="0.5"/>
+</svg>
